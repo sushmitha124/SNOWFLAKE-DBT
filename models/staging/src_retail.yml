@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: legacy_raw
+    database: legacy_retail_db
+    schema: raw
+    tables:
+      - name: orders
+      - name: returns
